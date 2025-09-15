@@ -16,7 +16,6 @@ import Lara from '@primeuix/themes/lara';
   imports: [
     BrowserModule,
     AppRoutingModule,
-    MainPage,
   ],
   providers: [
     provideBrowserGlobalErrorListeners(),

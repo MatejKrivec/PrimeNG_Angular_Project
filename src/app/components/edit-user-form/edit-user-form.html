@@ -1,41 +1,20 @@
-<h2>Edit Student</h2>
+<h2>Edit Student Classes</h2>
 <form (ngSubmit)="onSubmit()">
-  <p-iconField iconPosition="left">
-    <p-inputIcon styleClass="pi pi-user" />
-    <input type="text" pInputText [(ngModel)]="formData.name" name="name" placeholder="Name" required />
-  </p-iconField>
 
   <p-iconField iconPosition="left">
-    <p-inputIcon styleClass="pi pi-sort-numeric-up" />
-    <input type="number" pInputText [(ngModel)]="formData.age" name="age" placeholder="Age" required />
-  </p-iconField>
-
-  <p-iconField iconPosition="left">
-    <p-inputIcon styleClass="pi pi-graduation-cap" />
-    <input type="text" pInputText [(ngModel)]="formData.grade" name="grade" placeholder="Grade" required />
-  </p-iconField>
-
-  <p-iconField iconPosition="left">
-    <p-inputIcon styleClass="pi pi-info-circle" />
-    <select pInputText [(ngModel)]="formData.status" name="status">
-      <option value="active">Active</option>
-      <option value="inactive">Inactive</option>
-      <option value="pending">Pending</option>
-    </select>
-  </p-iconField>
-
-  <p-iconField iconPosition="left">
-    <p-inputIcon styleClass="pi pi-envelope" />
-    <input type="email" pInputText [(ngModel)]="formData.email" name="email" placeholder="Email" required />
-  </p-iconField>
-
-  <p-iconField iconPosition="left">
-    <p-inputIcon styleClass="pi pi-map-marker" />
-    <input type="text" pInputText [(ngModel)]="formData.city" name="city" placeholder="City" required />
+    <i class="pi pi-book"></i>
+    <p-multiSelect 
+      [options]="classOptions" 
+      [(ngModel)]="selectedClasses" 
+      name="classes" 
+      defaultLabel="Select Classes" 
+      display="chip">
+    </p-multiSelect>
   </p-iconField>
 
   <div class="form-actions">
     <p-button label="Save" icon="pi pi-check" type="submit" styleClass="p-button-sm p-button-success"></p-button>
     <p-button label="Cancel" icon="pi pi-times" (onClick)="onCancel()" type="button" styleClass="p-button-sm p-button-secondary"></p-button>
   </div>
+
 </form>
